@@ -1,0 +1,35 @@
+{
+  "name": "tui-demo",
+  "version": "1.0.0",
+  "description": "Ink TUI demo showcasing terminal UI components",
+  "main": "dist/bundle.cjs",
+  "bin": "dist/bundle.cjs",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.tsx",
+    "build:bundle": "node esbuild.config.mjs",
+    "build:exe": "node build-exe.mjs",
+    "build": "node build-exe.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ink": "^6.8.0",
+    "react": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "@types/react": "^19.2.14",
+    "esbuild": "^0.28.0",
+    "pkg": "^5.8.1",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  },
+  "pkg": {
+    "assets": [],
+    "targets": [
+      "node18-win-x64"
+    ]
+  }
+}
